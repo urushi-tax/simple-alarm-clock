@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Alarm Clock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="app-title">Alarm Clock</h1>
+
+    <div class="clock-display" id="currentTime">00:00:00</div>
+
+    <div class="alarm-section">
+      <label for="alarmInput" class="label">Set Alarm</label>
+      <input type="time" id="alarmInput" class="time-input">
+    </div>
+
+    <div class="button-group">
+      <button id="setBtn" class="btn btn-primary">Set Alarm</button>
+      <button id="cancelBtn" class="btn btn-secondary" disabled>Cancel</button>
+    </div>
+
+    <div class="status-badge" id="statusBadge">
+      <span class="status-dot" id="statusDot"></span>
+      <span id="statusText">No alarm set</span>
+    </div>
+
+    <div class="alarm-ringing hidden" id="alarmRinging">
+      <div class="ring-icon">&#9200;</div>
+      <p>Wake up!</p>
+      <button id="dismissBtn" class="btn btn-dismiss">Dismiss</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
